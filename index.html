@@ -4899,8 +4899,9 @@ const css=`
 #admWrap .adm-b,#admWrap .adm-in{border-radius:12px!important}
 #admWrap .adm-x{border-radius:50%!important;border-width:1px!important}
 #admWrap .adm-b:not(.ghost):not(.red){box-shadow:0 3px 0 #6b3f0f!important}
-#admDot{position:fixed;left:8px;bottom:8px;z-index:200;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:700 12px Georgia,serif;color:#e9c46a;background:rgba(10,8,20,.35);border:1px solid rgba(233,196,106,.25);opacity:.16;cursor:pointer;transition:opacity .25s,transform .25s;user-select:none;-webkit-user-select:none}
-#admDot:hover{opacity:.75;transform:scale(1.1)}
+#admDot{position:fixed;right:1px;bottom:1px;z-index:200;width:14px;height:14px;display:grid;place-items:center;font-size:0;color:transparent;background:none;border:0;opacity:.14;cursor:default;transition:opacity .25s;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#admDot:after{content:'';width:4px;height:4px;border-radius:50%;background:#e9c46a}
+#admDot:hover{opacity:.45}
 #admWrap{position:fixed;inset:0;z-index:210;display:none;font-family:'Nunito',system-ui,Arial,sans-serif;color:#f6eedb}
 #admWrap.open{display:block}
 #admShade{position:absolute;inset:0;background:rgba(5,4,12,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
